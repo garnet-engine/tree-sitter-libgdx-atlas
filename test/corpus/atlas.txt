@@ -1,0 +1,299 @@
+================================================================================
+Spine 3.x / libGDX single-page atlas with indented region properties
+================================================================================
+
+koa.png
+size: 72, 72
+format: RGBA8888
+filter: Nearest, Nearest
+repeat: none
+body
+  rotate: false
+  xy: 0, 0
+  size: 72, 72
+  orig: 72, 72
+  offset: 0, 0
+  index: -1
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (page
+    name: (page_name)
+    (property
+      key: (key)
+      value: (value_list
+        (number)
+        (number)))
+    (property
+      key: (key)
+      value: (value_list
+        (format)))
+    (property
+      key: (key)
+      value: (value_list
+        (filter)
+        (filter)))
+    (property
+      key: (key)
+      value: (value_list
+        (repeat_mode)))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (boolean)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number))))))
+
+================================================================================
+Spine 4.x unindented atlas with pma, scale, bounds, offsets, and degree rotation
+================================================================================
+
+hero.png
+size: 512, 256
+format: RGBA8888
+filter: Linear, MipMapLinearLinear
+repeat: xy
+pma: true
+scale: 0.5
+weapons/sword_01
+bounds: 2, 4, 64, 128
+offsets: 4, 6, 72, 140
+rotate: 90
+head
+bounds: 70, 4, 48, 48
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (page
+    name: (page_name)
+    (property
+      key: (key)
+      value: (value_list
+        (number)
+        (number)))
+    (property
+      key: (key)
+      value: (value_list
+        (format)))
+    (property
+      key: (key)
+      value: (value_list
+        (filter)
+        (filter)))
+    (property
+      key: (key)
+      value: (value_list
+        (repeat_mode)))
+    (property
+      key: (key)
+      value: (value_list
+        (boolean)))
+    (property
+      key: (key)
+      value: (value_list
+        (number)))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number))))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number))))))
+
+================================================================================
+Multi-page atlas with leading blank line and 9-patch split/pad
+================================================================================
+
+
+pages/ui_1.png
+size: 256, 256
+format: RGB888
+filter: Linear, Linear
+repeat: none
+ui/button normal
+  xy: 2, 2
+  size: 64, 32
+  split: 8, 8, 8, 8
+  pad: 4, 4, 4, 4
+
+pages/ui_2.png
+size: 128, 128
+icon_star
+  xy: 0, 0
+  size: 32, 32
+  index: 0
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (page
+    name: (page_name)
+    (property
+      key: (key)
+      value: (value_list
+        (number)
+        (number)))
+    (property
+      key: (key)
+      value: (value_list
+        (format)))
+    (property
+      key: (key)
+      value: (value_list
+        (filter)
+        (filter)))
+    (property
+      key: (key)
+      value: (value_list
+        (repeat_mode)))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number)))))
+  (page
+    name: (page_name)
+    (property
+      key: (key)
+      value: (value_list
+        (number)
+        (number)))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)))
+      (property
+        key: (key)
+        value: (value_list
+          (number))))))
+
+================================================================================
+Global header properties, custom string values, and consecutive single-word regions
+================================================================================
+
+version: 1
+
+atlas.png
+size: 64, 64
+custom_tag: x_axis, true_flag, 123px, hello world
+head
+arm
+  bounds: 0, 0, 16, 16
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (property
+    key: (key)
+    value: (value_list
+      (number)))
+  (page
+    name: (page_name)
+    (property
+      key: (key)
+      value: (value_list
+        (number)
+        (number)))
+    (property
+      key: (key)
+      value: (value_list
+        (string)
+        (string)
+        (string)
+        (string)))
+    (region
+      name: (region_name))
+    (region
+      name: (region_name)
+      (property
+        key: (key)
+        value: (value_list
+          (number)
+          (number)
+          (number)
+          (number))))))
+
+================================================================================
+Empty file
+================================================================================
+
+--------------------------------------------------------------------------------
+
+(source_file)
