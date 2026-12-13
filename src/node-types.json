@@ -1,0 +1,269 @@
+[
+  {
+    "type": "boolean",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "filter",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "format",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "page",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "page_name",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "property",
+          "named": true
+        },
+        {
+          "type": "region",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "page_name",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "property",
+    "named": true,
+    "fields": {
+      "key": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "key",
+            "named": true
+          }
+        ]
+      },
+      "value": {
+        "multiple": false,
+        "required": false,
+        "types": [
+          {
+            "type": "value_list",
+            "named": true
+          }
+        ]
+      }
+    }
+  },
+  {
+    "type": "region",
+    "named": true,
+    "fields": {
+      "name": {
+        "multiple": false,
+        "required": true,
+        "types": [
+          {
+            "type": "region_name",
+            "named": true
+          }
+        ]
+      }
+    },
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "region_name",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "repeat_mode",
+    "named": true,
+    "fields": {}
+  },
+  {
+    "type": "source_file",
+    "named": true,
+    "root": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": false,
+      "types": [
+        {
+          "type": "page",
+          "named": true
+        },
+        {
+          "type": "property",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": "value_list",
+    "named": true,
+    "fields": {},
+    "children": {
+      "multiple": true,
+      "required": true,
+      "types": [
+        {
+          "type": "boolean",
+          "named": true
+        },
+        {
+          "type": "filter",
+          "named": true
+        },
+        {
+          "type": "format",
+          "named": true
+        },
+        {
+          "type": "number",
+          "named": true
+        },
+        {
+          "type": "repeat_mode",
+          "named": true
+        },
+        {
+          "type": "string",
+          "named": true
+        }
+      ]
+    }
+  },
+  {
+    "type": ",",
+    "named": false
+  },
+  {
+    "type": ":",
+    "named": false
+  },
+  {
+    "type": "Alpha",
+    "named": false
+  },
+  {
+    "type": "Intensity",
+    "named": false
+  },
+  {
+    "type": "Linear",
+    "named": false
+  },
+  {
+    "type": "LuminanceAlpha",
+    "named": false
+  },
+  {
+    "type": "MipMap",
+    "named": false
+  },
+  {
+    "type": "MipMapLinearLinear",
+    "named": false
+  },
+  {
+    "type": "MipMapLinearNearest",
+    "named": false
+  },
+  {
+    "type": "MipMapNearestLinear",
+    "named": false
+  },
+  {
+    "type": "MipMapNearestNearest",
+    "named": false
+  },
+  {
+    "type": "Nearest",
+    "named": false
+  },
+  {
+    "type": "RGB565",
+    "named": false
+  },
+  {
+    "type": "RGB888",
+    "named": false
+  },
+  {
+    "type": "RGBA4444",
+    "named": false
+  },
+  {
+    "type": "RGBA8888",
+    "named": false
+  },
+  {
+    "type": "false",
+    "named": false
+  },
+  {
+    "type": "key",
+    "named": true
+  },
+  {
+    "type": "none",
+    "named": false
+  },
+  {
+    "type": "number",
+    "named": true
+  },
+  {
+    "type": "string",
+    "named": true
+  },
+  {
+    "type": "true",
+    "named": false
+  },
+  {
+    "type": "x",
+    "named": false
+  },
+  {
+    "type": "xy",
+    "named": false
+  },
+  {
+    "type": "y",
+    "named": false
+  }
+]

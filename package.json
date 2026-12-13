@@ -1,0 +1,33 @@
+{
+  "name": "tree-sitter-libgdx-atlas",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for libGDX and Spine texture atlas (.atlas) files",
+  "keywords": [
+    "incremental",
+    "parsing",
+    "tree-sitter",
+    "libgdx",
+    "spine",
+    "atlas",
+    "texture-atlas"
+  ],
+  "license": "MIT",
+  "main": "bindings/node",
+  "types": "bindings/node",
+  "files": [
+    "grammar.js",
+    "binding.gyp",
+    "prebuilds/**",
+    "bindings/node/*",
+    "queries/*",
+    "src/**"
+  ],
+  "scripts": {
+    "generate": "tree-sitter generate",
+    "test": "tree-sitter test",
+    "highlight": "tree-sitter highlight"
+  },
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.3"
+  }
+}
